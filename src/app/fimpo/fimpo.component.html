@@ -1,0 +1,16 @@
+<!-- <div class="fimpo-container"> -->
+<div class="fimpo-container h-full">
+  <!-- <div class="grid grid-nogutter h-full w-full"> -->
+  <!-- <div class="flex flex-column row-gap-3"> -->
+  <div class="flex flex-column row-gap-3 h-full">
+    <app-header class="header" [setitems]="items"></app-header>
+    <div class="body">
+      <router-outlet></router-outlet>
+    </div>
+    <div class="footer w-full">
+      <app-footer></app-footer>
+    </div>
+  </div>
+
+  <p-toast key="fimpo-toast" position="bottom-right"></p-toast>
+</div>

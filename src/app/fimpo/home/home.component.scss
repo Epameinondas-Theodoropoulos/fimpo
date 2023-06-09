@@ -1,0 +1,52 @@
+:host {
+
+}
+
+@keyframes floatAnimation {
+  0% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(0, -20px);
+  }
+  100% {
+    transform: translate(0, 0px);
+  }
+}
+
+::ng-deep .p-card {
+  transition: transform 0.3s;
+  &.p-component {
+    width: 360px;
+
+    @media screen and (min-width: 768px) {
+      width: 360px;
+    }
+
+    @media screen and (min-width: 1024px) {
+      width: 480px;
+      height: 280px;
+    }
+
+    @media screen and (min-width: 1920px) {
+      width: 900px;
+    }
+  }
+}
+
+p-card:hover {
+  animation: floatAnimation 0.5s ease;
+}
+
+
+::ng-deep .p-steps .p-steps-item .p-menuitem-link {
+  background: transparent;
+}
+
+::ng-deep .p-steps .p-steps-item.p-highlight .p-steps-title {
+  color: black;
+}
+
+.second-step {
+  // opacity: 0;
+}

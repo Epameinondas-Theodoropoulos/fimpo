@@ -1,0 +1,40 @@
+:host {
+
+}
+
+.fimpo-container {
+  // background: linear-gradient(200deg, #00bcd4, #3f51b5);
+  // background: url(../../assets/images/greek-islands-beach.jpg) no-repeat center fixed;
+  // -webkit-background-size: cover; /* pour anciens Chrome et Safari */
+  // background-size: cover; /* version standardisée */
+
+  background: linear-gradient(135deg, #00bcd4, #3f51b5, #673ab7, #9c27b0);
+  background-size: 200% 200%;
+  animation: gradientAnimation 12s ease infinite;
+}
+
+@keyframes gradientAnimation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.body {
+  flex: 1 0 0 ;
+}
+
+.header {
+  flex-shrink: 0;
+}
+
+.footer {
+  // position: fixed;
+  // bottom: 0;
+  flex-shrink: 0;
+}

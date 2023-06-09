@@ -1,0 +1,32 @@
+<div class="grid">
+  <div class="col-12">
+    <app-header [page]="'auth'" [setitems]="items"> </app-header>
+  </div>
+  <div class="col-12">
+    <div class="grid">
+      <div
+        class="col-12 lg:col-4 lg:col-offset-4 flex flex-column align-items-center"
+      >
+        <!-- <span class="general-font">Fimpo </span> -->
+        <p-image
+          src="../../assets/images/fimpo-no-text.png"
+          alt="Image"
+          width="200"
+        ></p-image>
+      </div>
+      <!-- <div class="flex align-items-center justify-content-center">
+      <p-image
+        src="../../assets/images/fimpo-no-text.png"
+        alt="Image"
+        width="200"
+      ></p-image>
+      <span class="general-font">Fimpo </span>
+    </div> -->
+    </div>
+    <div class="col-12">
+      <router-outlet></router-outlet>
+    </div>
+  </div>
+</div>
+
+<p-toast key="auth-toast" position="bottom-right"></p-toast>

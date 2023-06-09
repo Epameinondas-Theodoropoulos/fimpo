@@ -1,0 +1,132 @@
+// .tomeas {
+//     background-color: rgb(233, 233, 233);
+//     width: 100%;
+// }
+
+// span.ion-text-left {
+//     margin-right: auto;
+// }
+
+// ion-content {
+//     --padding-top: 40%;
+//     --padding-start: 10%;
+//     --padding-end: 10%;
+// }
+// .input-group {
+//     background: #fff;
+//     border-radius: 10px;
+//     overflow: hidden;
+//     margin-bottom: 15px;
+// }
+
+// .errors {
+//     font-size: small;
+//     color: #fff;
+//     background: var(--ion-color-danger);
+//     padding-left: 15px;
+//     padding-top: 5px;
+//     padding-bottom: 5px;
+// }
+
+// ion-toolbar {
+//     ion-title, .close {
+//         font-size: 0.9em;
+//     }
+
+
+// }
+
+// .register {
+//     justify-content: center;
+//     ion-button {
+//         font-size: 0.8em;
+//     }
+// }
+
+// // .imageList {
+// //     background-position: center; /* Center the image */
+// //     background-repeat: no-repeat; /* Do not repeat the image */
+// //     background-size: cover; /* Resize the background image to cover the entire container */
+// // }
+
+
+
+// h3 {
+//     margin-top: 4vh;
+//     margin-bottom: 4vh;
+//     width: 100%;
+//     text-align: center;
+//     border-bottom: 1px solid rgb(255, 255, 255);
+//     line-height: 0.1em;
+//  }
+
+//  h3 span {
+//      background:rgb(255, 255, 255);
+//      padding:0 10px;
+//      border-radius: 50%;
+//     color: black;
+//  }
+
+//  ion-item-divider {
+//      min-height: 1px;
+//     //  max-height: 1px;
+//      margin-top: 10px;
+//      margin-bottom: 10px;
+//      --color: rgb(255, 255, 255);
+//      --background: rgb(255, 255, 255);
+//  }
+
+// @import '../../../../node_modules/@nebular/theme/styles/global/breakpoints';
+
+// :host {
+//   $auth-layout-padding: 2.5rem;
+
+//   nb-card {
+//     margin: 0;
+//     height: calc(100vh - 2 * #{$auth-layout-padding});
+//   }
+
+//   .navigation .link {
+//     display: inline-block;
+//     text-decoration: none;
+
+//     nb-icon {
+//       font-size: 2rem;
+//       vertical-align: middle;
+//     }
+//   }
+
+//   .links nb-icon {
+//     font-size: 2.5rem;
+//   }
+
+//   nb-card-body {
+//     display: flex;
+//     width: 100%;
+//   }
+
+//   nb-auth-block {
+//     margin: auto;
+//   }
+
+//   @include media-breakpoint-down(sm) {
+//     nb-card {
+//       border-radius: 0;
+//       height: 100vh;
+//     }
+//   }
+
+//   ::ng-deep {
+//     nb-layout .layout .layout-container .content .columns nb-layout-column {
+//       padding: $auth-layout-padding;
+
+//       @include media-breakpoint-down(sm) {
+//         padding: 0;
+//       }
+//     }
+//   }
+// }
+
+span {
+  font-size: 5em;
+}

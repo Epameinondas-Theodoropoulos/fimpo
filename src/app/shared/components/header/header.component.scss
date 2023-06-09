@@ -1,0 +1,72 @@
+.header {
+  background-color: rgb(0 11 38);
+}
+
+#userAvatar .p-submenu-list {
+  right: 100%;
+  left: unset;
+}
+
+span {
+  font-size: 2em;
+  color: white;
+}
+
+::ng-deep p-menubar p-menubarsub {
+  &.p-element {
+    margin-top: 0.5em;
+  }
+
+  // .p-menuitem-link:not(.p-disabled):hover {
+  //   background: rgba(0, 5, 17, 0.836);
+  // }
+
+  .p-menuitem-link .p-menuitem-text, .p-menuitem-link .p-submenu-icon {
+    color: white !important;
+  }
+
+  .p-submenu-list {
+    background-color: rgb(0, 11, 38);
+    border: 1px #ffffff1a solid;
+  }
+
+  li p-menubarsub ul{
+    &.p-submenu-list {
+      background-color: rgb(0, 11, 38) !important;
+      border: 1px #ffffff1a solid !important;
+    }
+  }
+}
+
+::ng-deep .burger-menu {
+  p-menu div {
+    &.p-menu-overlay.p-component {
+      background-color: rgb(0, 11, 38) !important;
+      border: 1px #ffffff1a solid !important;
+
+      .p-menuitem .p-menuitem-link .p-menuitem-text, .p-menuitem-link .p-menuitem-icon {
+        color: white !important;
+      }
+
+      .p-menuitem-link:hover {
+        background: rgba(0, 5, 17, 0.836);
+      }
+    }
+  }
+
+  .p-button.p-button-text {
+    color: white;
+  }
+}
+
+::ng-deep .p-menubar.p-component {
+  border: 0;
+  background-color: rgb(0 11 38);
+  .p-menuitem-link:not(.p-disabled):hover {
+    background: rgba(0, 5, 17, 0.836) !important;
+  }
+
+  .p-menuitem.p-menuitem-active {
+    background: transparent;
+  }
+}

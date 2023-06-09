@@ -1,0 +1,204 @@
+/* You can add global styles to this file, and also import other style files */
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  background: rgb(0 11 38);
+  font-family: Arial, Helvetica, sans-serif;
+// height: 100%;
+  min-height: 100%;
+}
+
+html {
+  overflow: scroll;
+  overflow-x: hidden;
+
+}
+
+// Hide scroll bar, but while still being able to scroll
+::-webkit-scrollbar {
+  width: 0px;
+  background: transparent; /* make scrollbar transparent */
+}
+
+@font-face {
+  font-family: 'Sawarabi_Mincho';
+  src: url('./assets/fonts/Sawarabi_Mincho/SawarabiMincho-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+h1, h2, h3, h4, h5, h6, span, label, small {
+  font-family: 'Sawarabi_Mincho';
+}
+
+.general-font {
+  color: white;
+}
+
+.center-spinner-full-page {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.vertical-middle {
+  vertical-align: middle !important;
+}
+
+.p-inputtext {
+  width: 100% !important;
+}
+
+p-inputnumber {
+  width: 100% !important;
+  span {
+    width: 100%;
+  }
+}
+
+/*
+** Divider
+*/
+
+.p-divider {
+  &.p-divider-solid.p-divider-horizontal:before {
+    border-color: rgb(6, 162, 209);
+  }
+}
+
+
+/*
+** Chips
+*/
+.p-chips {
+  &.p-component {
+    width: 100%;
+  }
+}
+
+/*
+** Dialog
+*/
+.p-dialog {
+  .p-dialog-header {
+    background: rgb(0, 11, 38);
+    color: white;
+
+    .p-dialog-header-icons {
+      .p-dialog-header-icon {
+
+        &:enabled {
+          color: white;
+
+          &:hover {
+            color: black;
+            background: white;
+          }
+
+          &:focus {
+            box-shadow: 0 0 0 0.2rem black;
+          }
+        }
+
+      }
+    }
+  }
+
+  .p-dialog-content {
+    padding: 2rem 1.5rem;
+  }
+
+  &.full-screen-dialog {
+    max-width: calc(100% - 30px);
+    max-height: calc(100% - 30px);
+
+    .p-dialog-header {
+      padding: 1rem;
+    }
+
+    .p-dialog-content {
+      padding: 2rem 1.5rem 2rem;
+    }
+
+    &.with-footer-buttons {
+      .p-dialog-content {
+        max-height: calc(100vh - 160px);
+        padding: 2rem 1.5rem 2rem !important;
+      }
+    }
+  }
+
+  &.with-footer-buttons {
+    .p-dialog-content {
+      padding: 2rem 1.5rem 75px;
+    }
+  }
+
+  .footer-buttons {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    z-index: 1;
+    background: rgb(0, 11, 38);
+  }
+}
+
+
+
+/**********************************************************************************************************************************/
+/* You can add global styles to this file, and also import other style files */
+// html, body {
+//   margin: 0;
+//   padding: 0;
+
+//   height: 100%;
+//   font-family: Arial, Helvetica, sans-serif;
+// }
+
+/* CAN (MUST) BE REMOVED ! Sample Global style */
+// .container {
+//   height: 100%;
+//   display: flex;
+//   flex-direction: column;
+//   align-items: center;
+//   justify-content: center;
+
+//   background: url(./assets/greek-islands-beach.jpg) no-repeat center fixed;
+//   -webkit-background-size: cover; /* pour anciens Chrome et Safari */
+//   background-size: cover; /* version standardisée */
+
+//   .title {
+//     color: white;
+//     margin: 0;
+//     padding: 50px 20px;
+//   }
+
+//   a {
+//     color: #fff !important;
+//     text-transform: uppercase;
+//     text-decoration: none;
+//     background: #ed3330;
+//     padding: 20px;
+//     border-radius: 5px;
+//     display: inline-block;
+//     border: none;
+//     transition: all 0.4s ease 0s;
+
+//     &:hover {
+//       background: #fff;
+//       color: #ed3330 !important;
+//       letter-spacing: 1px;
+//       -webkit-box-shadow: 0px 5px 40px -10px rgba(0,0,0,0.57);
+//       -moz-box-shadow: 0px 5px 40px -10px rgba(0,0,0,0.57);
+//       box-shadow: 5px 40px -10px rgba(0,0,0,0.57);
+//       transition: all 0.4s ease 0s;
+//     }
+//   }
+// }
+

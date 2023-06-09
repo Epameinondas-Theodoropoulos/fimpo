@@ -1,0 +1,85 @@
+<div class="grid nogutter first-step">
+  <div class="col-6 p-2 flex justify-content-center align-items-center">
+    <p-card
+      header="Select your images folder"
+      subheader="Out A.I. will do all the work"
+      [styleClass]="''"
+    >
+      <ng-template pTemplate="footer">
+        <p-button
+          label="Select Images Folder"
+          icon="pi pi-copy"
+          (click)="selectImagesFolderElectronType()"
+        ></p-button>
+        <div *ngIf="inpImgs.length > 0">
+          <img *ngFor="let pic of inpImgs" [src]="pic" width="100" />
+        </div>
+        <p-button
+          label="Next"
+          icon="pi pi-angle-right"
+          (click)="nextStep()"
+        ></p-button>
+      </ng-template>
+    </p-card>
+  </div>
+
+  <div class="col-6 p-2 flex justify-content-center align-items-center">
+    <p-card header="Select one image" subheader="Our A.I. will do the magic">
+      <!-- <ng-template pTemplate="header">
+        <img
+          alt="Card"
+          src="https://primefaces.org/cdn/primeng/images/usercard.png"
+        />
+      </ng-template> -->
+      <!-- <p>
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Inventore sed
+      consequuntur error repudiandae numquam deserunt quisquam repellat libero
+      asperiores earum nam nobis, culpa ratione quam perferendis esse,
+      cupiditate neque quas!
+    </p> -->
+      <ng-template pTemplate="footer">
+        <!-- <p-fileUpload
+        mode="basic"
+        chooseLabel="Select Image"
+        name="demo[]"
+        accept="image/jpeg, image/png"
+        [maxFileSize]="10000000"
+        (onSelect)="onUpload($event)"
+        [multiple]="true"
+      ></p-fileUpload> -->
+
+        <p-button
+          label="Select Electron Image"
+          icon="pi pi-file"
+          (click)="selectImageElectronType()"
+        ></p-button>
+        <img *ngIf="inpImg !== ''" [src]="inpImg" width="70" />
+        <!-- <img
+        src="file:\\\C:\Users\EPAMEINONDAS\Downloads\fimpo-no-text.png"
+        width="70"
+      />
+      <img src="../../../assets/images/fimpo-no-text.png" width="70" /> -->
+      </ng-template>
+    </p-card>
+  </div>
+
+  <div class="col-6 p-2 flex justify-content-center align-items-center">
+    <p-card header="Select images path - TESTING" [styleClass]="''">
+      <ng-template pTemplate="footer">
+        <p-button
+          label="Select images path"
+          icon="pi pi-copy"
+          (click)="selectImagesPaths()"
+        ></p-button>
+      </ng-template>
+    </p-card>
+  </div>
+
+  <div class="col-6 p-2 flex justify-content-center align-items-center">
+    <p-button
+      label="Create Folders"
+      icon="pi pi-file"
+      (click)="createFolders()"
+    ></p-button>
+  </div>
+</div>

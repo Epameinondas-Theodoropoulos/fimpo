@@ -1,0 +1,28 @@
+::ng-deep .p-component {
+  &.p-messages {
+      .p-message {
+          margin: 0;
+
+          &.p-message-info {
+              background: #8b5cf6;
+              border: solid #672bef;
+              border-width: 0 0 0 6px;
+              color: #2c0090;
+          }
+
+          .p-message-wrapper {
+            display: flex;
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+
+              i {
+                  vertical-align: middle;
+                  margin-right: 0.5rem;
+              }
+
+          }
+
+      }
+  }
+}

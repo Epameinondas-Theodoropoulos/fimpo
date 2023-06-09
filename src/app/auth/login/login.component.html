@@ -1,0 +1,68 @@
+<div class="grid">
+  <div
+    class="col-12 lg:col-4 lg:col-offset-4 flex flex-column align-items-center"
+  >
+    <h1 id="title" class="title general-font">Welcome to Fimpo</h1>
+  </div>
+
+  <form
+    class="col-12 lg:col-4 lg:col-offset-4 flex flex-column"
+    (ngSubmit)="onSubmit()"
+    [formGroup]="credentials"
+    aria-labelledby="title"
+  >
+    <div class="grid">
+      <div class="col-12">
+        <label class="label general-font" for="email">Email</label>
+        <input
+          formControlName="email"
+          id="email"
+          name="email"
+          placeholder="Email"
+          type="text"
+          pInputText
+        />
+        <app-validation-message [control]="email"> </app-validation-message>
+      </div>
+
+      <div class="col-12">
+        <label class="label general-font" for="password">Password</label>
+        <input
+          pInputText
+          placeholder="Password"
+          formControlName="password"
+          id="password"
+          name="password"
+          (input)="formatPassword()"
+        />
+        <app-validation-message [control]="password"> </app-validation-message>
+      </div>
+    </div>
+
+    <button
+      pButton
+      type="submit"
+      label="Log In"
+      [disabled]="!credentials.valid"
+    ></button>
+
+    <p-divider type="solid"></p-divider>
+
+    <section class="another-action general-font" aria-label="Register">
+      <a class="text-link general-font" routerLink="../auth/forget-password"
+        >Forget Password</a
+      >
+    </section>
+  </form>
+
+  <div class="col-12">
+    <div
+      class="text-center vertical-middle center-spinner-full-page"
+      *ngIf="isLoading"
+    >
+      <p-progressSpinner></p-progressSpinner>
+    </div>
+  </div>
+</div>
+
+<p-blockUI [blocked]="isLoading"></p-blockUI>

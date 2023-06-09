@@ -1,0 +1,54 @@
+<div class="grid header grid-nogutter">
+  <div class="col-12">
+    <div class="grid grid-nogutter">
+      <div class="col-12">
+        <p-menubar [model]="items">
+          <ng-template pTemplate="start" *ngIf="page !== 'auth'">
+            <div
+              class="flex flex-wrap align-items-center justify-content-start"
+            >
+              <!-- <p-image
+                src="../../../../assets/images/fimpo-no-text.png"
+                alt="Image"
+                width="70"
+              ></p-image> -->
+              <!-- <span>Fimpo</span> -->
+            </div>
+          </ng-template>
+
+          <ng-template pTemplate="end" *ngIf="page !== 'auth'">
+            <div
+              class="flex align-items-center justify-content-between burger-menu"
+            >
+              <button
+                class="p-button-text"
+                type="button"
+                pButton
+                pRipple
+                icon="pi pi-bars"
+                iconPos="right"
+                [label]="'Menu'"
+                (click)="menu.toggle($event)"
+              ></button>
+              <p-menu #menu [popup]="true" [model]="userMenu"></p-menu>
+            </div>
+          </ng-template>
+          <ng-template pTemplate="end" *ngIf="page === 'auth'">
+            <div class="flex align-items-center justify-content-between">
+              <button
+                *ngIf="!isLogin"
+                [routerLink]="['/auth', 'login']"
+                routerLinkActive="router-link-active"
+                class="p-button-text"
+                type="button"
+                pButton
+                pRipple
+                label="Login"
+              ></button>
+            </div>
+          </ng-template>
+        </p-menubar>
+      </div>
+    </div>
+  </div>
+</div>
